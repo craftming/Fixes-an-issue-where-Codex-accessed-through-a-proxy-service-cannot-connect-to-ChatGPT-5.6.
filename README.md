@@ -19,7 +19,7 @@
 
 确认中转站配置完成后，选择要使用的供应商并启用。
 
-![在 CCS 中配置并启用中转站](./images/step-1-ccs-config.png)
+![在 CCS 中配置并启用中转站](a44407ce247022f2ebeea25e7eee31ac.png)()
 
 ## 第二步：在 Codex++ 中导入供应商
 
